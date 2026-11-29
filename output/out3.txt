@@ -1628,6 +1628,7 @@ TVB星河1080,http://cc.123.rr.kg/163189/tvbxh
 中天新闻2,https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
 TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
 寰宇新聞台,http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
+寰宇新闻,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
 寰宇新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
 寰宇新闻,http://159.75.4.149:99/清风/iptv.php?token=fa3b99bb95bdd339eebec0e0cb4904d6&ch=c37a8a6fedcfb3a4
 動物星球,http://66.187.76.101:9321/live/dwxq.m3u8?h=165f818777e32a99c7d01b91905bcb62&e=1796111788
