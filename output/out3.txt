@@ -2180,12 +2180,21 @@ NOW英超3,http://109.61.81.147:1935/cdn7/767/mpegts?token=1d8c18a3d377f5418d250
 无线新闻台1,http://cc.123.rr.kg/163189/wxxwt
 无线新闻台2,https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
 无线新闻台3,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
+娱乐新闻台,http://ksyun-hdllive.miglass.mi.com/live/83gngy9fajuygjxcu6pmp3mqyt4pg8urk5bqp2vn6d2tx6x2rkawnet2g68h.flv
 TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/
 TVB生活,https://hrtv.118138.xyz/hr/VFZC55Sf5rS7.m3u8
 TVB千禧经典,https://hrtv.118138.xyz/hr/VFZC5Y2D56an57uP5YW4.m3u8
 TVB煲劇,https://hrtv.118138.xyz/hr/VFZC54Wy5YqH.m3u8
 TVB经典台,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
-TVB娱乐新闻,https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
+TVB娱乐新闻0,https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
+千禧经典,http://ksyun-hdllive.miglass.mi.com/live/uemxzduw9uuc9y56jx6ggv5ua6uu3v8jwub7hyb6ktbmpdjz6qe4vpewb5b9.flv
+TVB处境剧,http://ksyun-hdllive.miglass.mi.com/live/87667vd4ms3sws6ugwcgaymygprqt6cqg6ysaumphtz93mgm8z4b2xw9y7h6.flv
+美亚电影台,http://ksyun-hdllive.miglass.mi.com/live/22cnz9wywkr8fk2uu79bv5xb7x54dddhbygyezka6epb3ftqw4p47j5k93vt.flv
+TVB黃金華劇,http://ksyun-hdllive.miglass.mi.com/live/wp746d8wv8hf2rgygyxpn488vvqcjhmfcy8gmsa7kpb95v6sewndzrqpa3ue.flv
+亚视经典剧,http://ksyun-hdllive.miglass.mi.com/live/vkwnwjnwgmw4dn9ehcu5gek2gbq5hxxwezye7a3w3w8bfgx2yjju9xaknp8p.flv
+MyTvSuper,http://ksyun-hdllive.miglass.mi.com/live/xr9kbc5erp9xq8bhjkr8tujeaq33u6e6q5tb878bdvdw3dg6whpyza57wgct.flv
+super综艺游戏节目,http://ksyun-hdllive.miglass.mi.com/live/7v5yusry7cu5bxk5u89uzd7c3a5e3cb4h35erneeunyc6fndk4faba6wbr4w.flv
+super爱回家,http://ksyun-hdllive.miglass.mi.com/live/ua83nn7an5nqvbr8jqwnas6jws7pppp5hjgbfaavn74rbvpwgszzd2gc8ppn.flv
 HOY TV,https://cc.123.rr.kg/163189/hoy
 TVB娱乐新闻,http://cc.123.rr.kg/163189/ylxw
 澳门莲花,http://cc.123.rr.kg/163189/amlh
@@ -2195,6 +2204,7 @@ TVB娱乐新闻,http://cc.123.rr.kg/163189/ylxw
 TVB1~,https://hrtv.118138.xyz/hr/VFZCMQ.m3u8
 TVBE~,https://hrtv.118138.xyz/hr/VFZCRQ.m3u8
 TVBJ1~,https://hrtv.118138.xyz/hr/VFZCSjE.m3u8
+NOW新闻台,http://livepull.go2yd.com/live/tpwh4msers9mb3tf.flv
 NOW新闻台0,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
 HOY77,https://fast.hidns.vip/163189/hoy
 HOY78,https://fast.hidns.vip/163189/hoy78
@@ -2534,6 +2544,20 @@ CHC家庭影院,http://27.215.49.205:7788/644368373
 解说_冷君说电影,https://live.metshop.top/huya/16739452
 解说_恐怖电影解说,https://live.metshop.top/huya/16741179
 测试区_7890,#genre#
+松视1台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/s1t.flv
+香蕉台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/xjt.flv
+惊艳台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jyt.flv
+Erika Fan标签,https://xcdn12.zgnzcyw.com/video/m3u8/202310/10/79b46388063a/playlist.m3u8
+纯洁,https://s12.lzaotw.com/video/m3u8/202310/07/8eb616ae87f9/playlist.m3u8
+一个成熟的女人变了,https://xcdn12.zgnzcyw.com/video/m3u8/202310/12/d5b319f6c280/playlist.m3u8
+乳离异人妻,https://xcdn12.zgnzcyw.com/video/m3u8/202310/10/b12cd3b514b0/playlist.m3u8
+朋友拍摄,https://xcdn12.zgnzcyw.com/video/m3u8/202310/10/862578adedc9/playlist.m3u8
+独特的表演者,https://s12.lzaotw.com/video/m3u8/202310/07/7ad0b167abc0/playlist.m3u8
+千城涟漪露娜酱,https://xcdn12.zgnzcyw.com/video/m3u8/202310/10/8307cbf36c0e/playlist.m3u8
+3P诱人,https://xcdn11.uedugtgt.com/video/m3u8/202310/30/c87e8f3737c7/playlist.m3u8
+白杯自然养生师,https://xcdn11.uedugtgt.com/video/m3u8/202309/26/75c634453eed/playlist.m3u8
+我的试用书,https://s12.lzaotw.com/video/m3u8/202310/11/1325819d98b5/playlist.m3u8
+美少女,https://s12.lzaotw.com/video/m3u8/202310/12/3cce03b23f99/playlist.m3u8
 深沼-明里紬,https://t33.cdn2020.com/video/m3u8/2025/08/31/c1f24964/index.m3u8
 美女的震撼3P,https://t33.cdn2020.com/video/m3u8/2025/08/31/be574268/index.m3u8
 器-椎名由奈,https://t33.cdn2020.com/video/m3u8/2025/08/31/c1d2e315/index.m3u8
@@ -2770,7 +2794,6 @@ Kaede-chan 过去的,https://s12.lzaotw.com/video/m3u8/202310/11/9da3a39a91ed/pl
 第一次沉醉*爱,https://xcdn12.zgnzcyw.com/video/m3u8/202310/07/7304b3baedd4/playlist.m3u8
 一位拥有四道阳光,https://s13.lzaotw.com/video/m3u8/202311/27/07d5e3db3037/playlist.m3u8
 一干滴,https://s12.lzaotw.com/video/m3u8/202310/19/01640c0d4db9/playlist.m3u8
-千城涟漪露娜酱,https://xcdn12.zgnzcyw.com/video/m3u8/202310/10/8307cbf36c0e/playlist.m3u8
 杂志模特儿,https://s11.dqsldz.com/video/m3u8/202309/03/bebee442c25b/playlist.m3u8
 嘴巴狂攻超萌,https://xcdn12.zgnzcyw.com/video/m3u8/202310/13/ffc4032b3d3c/playlist.m3u8
 公园里的人们,https://xcdn11.uedugtgt.com/video/m3u8/202308/29/2ab8055d53ce/playlist.m3u8
