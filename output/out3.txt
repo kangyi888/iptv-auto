@@ -2178,19 +2178,23 @@ NOW英超3,http://109.61.81.147:1935/cdn7/767/mpegts?token=1d8c18a3d377f5418d250
 翡翠台3,http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 翡翠台4,https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
 无线新闻台1,http://cc.123.rr.kg/163189/wxxwt
-无线新闻台2,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8
+无线新闻台2,https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
 无线新闻台3,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/
+TVB生活,https://hrtv.118138.xyz/hr/VFZC55Sf5rS7.m3u8
+TVB千禧经典,https://hrtv.118138.xyz/hr/VFZC5Y2D56an57uP5YW4.m3u8
+TVB煲劇,https://hrtv.118138.xyz/hr/VFZC54Wy5YqH.m3u8
+TVB经典台,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
+TVB娱乐新闻,https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
 HOY TV,https://cc.123.rr.kg/163189/hoy
 TVB娱乐新闻,http://cc.123.rr.kg/163189/ylxw
 澳门莲花,http://cc.123.rr.kg/163189/amlh
 凤凰中文0,http://cc.123.rr.kg/163189/fhzw
 凤凰资讯0,http://cc.123.rr.kg/163189/fhzx
 凤凰香港0,http://cc.123.rr.kg/163189/fhhk
-凤凰香港2,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
-TVB1,https://hrtv.118138.xyz/hr/VFZCMQ.m3u8
-TVBE,https://hrtv.118138.xyz/hr/VFZCRQ.m3u8
-TVBJ1,https://hrtv.118138.xyz/hr/VFZCSjE.m3u8
+TVB1~,https://hrtv.118138.xyz/hr/VFZCMQ.m3u8
+TVBE~,https://hrtv.118138.xyz/hr/VFZCRQ.m3u8
+TVBJ1~,https://hrtv.118138.xyz/hr/VFZCSjE.m3u8
 NOW新闻台0,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
 HOY77,https://fast.hidns.vip/163189/hoy
 HOY78,https://fast.hidns.vip/163189/hoy78
