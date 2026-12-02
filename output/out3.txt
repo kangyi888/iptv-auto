@@ -87,7 +87,6 @@ CCTV-央视台球,http://192.151.150.154/live/ystq.m3u8
 岭南戏曲,http://107.150.60.122/live/gdlnxq.m3u8
 广东4K超高清,http://107.150.60.122/live/gdtvs3.m3u8
 广东少儿,http://107.150.60.122/live/gdtvs5.m3u8
-广东体育,http://gdsport.ccwu.cc/hls/1/index.m3u8
 广东体育,http://hmfs.f3322.net:3388/hls/6/index.m3u8
 广东体育,http://107.150.60.122/live/gdty.m3u8
 广东民生,http://107.150.60.122/live/gdgg.m3u8
@@ -469,22 +468,18 @@ CETV4HD,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226724/1.m3u8$rrs01
 广州南国都市,https://tencentplaybusiness.gztv.com/live/nanguodushi.m3u8
 广东新闻,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdxw#http://bztv.tvbus.cc:8081/cdnlive/gdxw.m3u8#http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub
 广东体育,https://2.fast.hidns.vip/163189/gdty#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdty#http://bztv.tvbus.cc:8081/cdnlive/gdty.m3u8#http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub
-广东珠江,https://gx.484947.xyz/PLTV/77777777/224/3221225717/index.m3u8?servicetype=1&&IASHttpSessionId=RR778520250111113355399717&ispcode=1108#https://2.fast.hidns.vip/163189/gdzj#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdzj#http://bztv.tvbus.cc:8081/cdnlive/gdzj.m3u8#http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub
-大湾区卫视,https://gx.484947.xyz/PLTV/77777777/224/3221225748/index.m3u8?servicetype=1&&IASHttpSessionId=RR778520250111113355399717&ispcode=1108
+广东珠江,http://8.138.7.223/tv/gdzj.m3u8#https://2.fast.hidns.vip/163189/gdzj#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdzj#http://bztv.tvbus.cc:8081/cdnlive/gdzj.m3u8#http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub
+大湾区卫视,http://8.138.7.223/tv/dwq.m3u8
 五星体育,https://cdn15.163189.xyz/163189/wxty
-Now新闻,https://fast.hidns.vip/163189/now#http://173.208.234.146/live/nowxw.m3u8
+Now新闻,https://fast.hidns.vip/163189/now
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct/#https://cdn3.indevs.in/stream/tvb/fct4k/
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
-鳳凰中文,http://cc.123.rr.kg/163189/fhzw#http://173.208.234.146/live/fhzw.m3u8
-鳳凰資訊,http://cc.123.rr.kg/163189/fhzx#http://173.208.234.146/live/fhzx.m3u8
-鳳凰HK,http://cc.123.rr.kg/163189/fhhk#http://173.208.234.146/live/fhxg.m3u8
-中天新闻,http://173.208.234.146/live/ctinews.m3u8
-美亚电影,http://173.208.234.146/live/mymovie.m3u8
-爆谷台,http://173.208.234.146/live/nowbg.m3u8
-星影台,http://173.208.234.146/live/nowxy.m3u8
+鳳凰中文,http://cc.123.rr.kg/163189/fhzw
+鳳凰資訊,http://cc.123.rr.kg/163189/fhzx
+鳳凰HK,http://cc.123.rr.kg/163189/fhhk
 香港卫视,http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
 TVB娱乐新闻台,http://cc.123.rr.kg/163189/ylxw
-华丽翡翠台,https://cdn3.indevs.in/stream/live/hlt/
+华丽翡翠台,http://cc.123.rr.kg/163189/hlfct#https://cdn3.indevs.in/stream/live/hlt/
 千禧经典台,https://cdn3.indevs.in/stream/live/tvbc/
 美亚C+,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
 天映频道,https://cdn3.indevs.in/stream/live/typd/#https://10.fast.hidns.vip/163189/typd/
@@ -502,16 +497,8 @@ ViuTVsix,https://10.fast.hidns.vip/163189/viu6/
 HOY77,https://fast.hidns.vip/163189/hoy#https://cdn6.cc.cd/163189/hoy
 HOY资讯台,https://fast.hidns.vip/163189/hoy78
 HOY国际财经台,https://cdn11.163189.xyz/163189/hoy76
-HOY77,http://play.wenxiang.cn/live/43dc6fc9b1af5af8ec332f3c88b95e4a.flv
-HOY78,http://play.wenxiang.cn/live/cf4526f51988d0ed065b5c3fa4bc925d.flv
-黄金华剧台,https://play.wenxiang.cn/live/6071069c620fa62c961d173617efbc33.flv
-黄金华剧台粤,https://play.wenxiang.cn/live/08b0fcc45b136a36749c524a3a140efa.flv
-黄金翡翠台,https://play.wenxiang.cn/live/0389d29514f0290d6c774eb18f0d604a.flv
-美亚电影台粤,https://play.wenxiang.cn/live/38a106306847b2579080984fab9ca49a.flv
-美亚电影台国,https://play.wenxiang.cn/live/d15690a84b5ad631f11228268ba8dca8.flv
 翡翠剧集台,http://cc.123.rr.kg/163189/tvbd
-无线新闻台,https://php.946985.filegear-sg.me/tvbnews.php?id=c
-無綫新聞台國際版,https://php.946985.filegear-sg.me/tvbnews.php?id=inews
+无线新闻台,https://cc.123.rr.kg/163189/wxxw
 TVB星河,http://cc.123.rr.kg/163189/tvbxh#https://cdn3.indevs.in/stream/live/tvbxh/
 无线功夫,https://cc.123.rr.kg/163189/yzwx
 澳视澳门,http://cc.123.rr.kg/163189/asam
@@ -534,18 +521,7 @@ RTHK32,https://fast.hidns.vip/163189/rthk32
 亚洲新闻,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
 红牛REDBULL TV,https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
 Love Nature,https://bamus-lovenature-lg.amagi.tv/1080p-cc/index.m3u8#https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
-新加坡CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
-国家地理,http://122.224.58.42:85/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
-凤凰电影,http://122.224.58.42:85/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
-探索频道,http://122.224.58.42:85/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
-KBS国际,http://122.224.58.42:85/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
-NHK,http://122.224.58.42:85/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
-CNN,http://122.224.58.42:85/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
-HBO,http://122.224.58.42:85/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
 rrs03-央视频道,#genre#
-CCTV-1HD,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226635/1.m3u8
-CCTV-1HD,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226638/1.m3u8
-CCTV-1HD,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226736/1.m3u8
 CCTV-1HD,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226737/1.m3u8
 CCTV-2HD,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226739/1.m3u8
 CCTV-3HD,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226720/1.m3u8
@@ -862,6 +838,8 @@ TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
 寰宇新闻,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
 寰宇新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
 汕头,#genre#
+汕头综合,js://sttv.js?id=st1
+汕头经济,js://sttv.js?id=st2
 汕头综合,http://8.138.7.223/tv/gdst.php?id=st1
 汕头经济,http://8.138.7.223/tv/gdst.php?id=st2
 汕头综合,http://27.41.245.196:12315/hls/901/index.m3u8
@@ -1917,6 +1895,7 @@ NOW新闻台,http://livepull.go2yd.com/live/tpwh4msers9mb3tf.flv
 NOW新闻台0,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
 HOY77,https://fast.hidns.vip/163189/hoy
 HOY78,https://fast.hidns.vip/163189/hoy78
+华丽翡翠台,https://cdn3.indevs.in/stream/live/hlt/
 华丽翡翠台(新加坡),https://cdn3.indevs.in/stream/live/jade/
 Astro欢喜台,https://cdn3.indevs.in/stream/live/hxt/
 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
@@ -2242,6 +2221,7 @@ CHC家庭影院,http://175.24.134.198:1234/644368373
 松视1台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/s1t.flv
 香蕉台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/xjt.flv
 惊艳台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jyt.flv
+18岁体操服,https://17bb.zgnzcyw.com/video/m3u8/202507/06/2f7f198db36f/playlist.m3u8
 Erika Fan标签,https://xcdn12.zgnzcyw.com/video/m3u8/202310/10/79b46388063a/playlist.m3u8
 纯洁,https://s12.lzaotw.com/video/m3u8/202310/07/8eb616ae87f9/playlist.m3u8
 一个成熟的女人变了,https://xcdn12.zgnzcyw.com/video/m3u8/202310/12/d5b319f6c280/playlist.m3u8
