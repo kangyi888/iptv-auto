@@ -471,7 +471,7 @@ CETV4HD,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226724/1.m3u8$rrs01
 广东珠江,http://8.138.7.223/tv/gdzj.m3u8#https://2.fast.hidns.vip/163189/gdzj#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdzj#http://bztv.tvbus.cc:8081/cdnlive/gdzj.m3u8#http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub
 大湾区卫视,http://8.138.7.223/tv/dwq.m3u8
 五星体育,https://cdn15.163189.xyz/163189/wxty
-Now新闻,https://fast.hidns.vip/163189/now
+Now新闻,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8#https://fast.hidns.vip/163189/now
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct/#https://cdn3.indevs.in/stream/tvb/fct4k/
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
 鳳凰中文,http://cc.123.rr.kg/163189/fhzw
@@ -494,10 +494,10 @@ TVB1,http://cc.123.rr.kg/163189/tvb1
 TVBJ1,http://cc.123.rr.kg/163189/j1
 ViuTV,https://10.fast.hidns.vip/163189/viu/
 ViuTVsix,https://10.fast.hidns.vip/163189/viu6/
-HOY77,https://fast.hidns.vip/163189/hoy#https://cdn6.cc.cd/163189/hoy
-HOY资讯台,https://fast.hidns.vip/163189/hoy78
-HOY国际财经台,https://cdn11.163189.xyz/163189/hoy76
-翡翠剧集台,http://cc.123.rr.kg/163189/tvbd
+HOY77,https://hrtv.118138.xyz/hr/SE9ZIDc3.m3u8#https://fast.hidns.vip/163189/hoy#https://cdn6.cc.cd/163189/hoy
+HOY资讯台,https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8#https://fast.hidns.vip/163189/hoy78
+HOY国际财经台,https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8#https://cdn11.163189.xyz/163189/hoy76
+翡翠剧集台,https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8#http://cc.123.rr.kg/163189/tvbd
 无线新闻台,https://cc.123.rr.kg/163189/wxxw
 TVB星河,http://cc.123.rr.kg/163189/tvbxh#https://cdn3.indevs.in/stream/live/tvbxh/
 无线功夫,https://cc.123.rr.kg/163189/yzwx
@@ -837,6 +837,7 @@ TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
 寰宇新聞台,http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
 寰宇新闻,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
 寰宇新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
+寰宇新闻台湾,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze75Y-w5rm-.m3u8
 汕头,#genre#
 汕头综合,js://sttv.js?id=st1
 汕头经济,js://sttv.js?id=st2
@@ -1377,6 +1378,7 @@ Victory张靓颖,https://vdse.bdstatic.com//b39acdea3ded080449c968f0a3ed4fac.mp4
 翡翠台,http://cc.123.rr.kg/163189/fct
 N新闻台,http://66.187.76.101:9321/live/nownews.m3u8?h=c322e63865564d25bcb795c10e7d374c&e=1796111788
 N新闻台,https://fast.hidns.vip/163189/now
+HOY资讯台,https://fast.hidns.vip/163189/hoy78
 无线新闻台,rtmp://school.3class.cc/live/yifaTV-125
 无线新闻台1080,http://cc.123.rr.kg/163189/wxxwt
 无线新闻台1080,http://cc.123.rr.kg/163189/wxxw
@@ -1886,6 +1888,7 @@ MyTvSuper,http://ksyun-hdllive.miglass.mi.com/live/xr9kbc5erp9xq8bhjkr8tujeaq33u
 super综艺游戏节目,http://ksyun-hdllive.miglass.mi.com/live/7v5yusry7cu5bxk5u89uzd7c3a5e3cb4h35erneeunyc6fndk4faba6wbr4w.flv
 super爱回家,http://ksyun-hdllive.miglass.mi.com/live/ua83nn7an5nqvbr8jqwnas6jws7pppp5hjgbfaavn74rbvpwgszzd2gc8ppn.flv
 HOY TV,https://cc.123.rr.kg/163189/hoy
+翡翠剧集台,http://cc.123.rr.kg/163189/tvbd
 TVB娱乐新闻,http://cc.123.rr.kg/163189/ylxw
 澳门莲花,http://cc.123.rr.kg/163189/amlh
 凤凰中文0,http://cc.123.rr.kg/163189/fhzw
