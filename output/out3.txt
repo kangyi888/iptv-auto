@@ -843,10 +843,6 @@ TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
 汕头经济,js://sttv.js?id=st2
 汕头综合,http://8.138.7.223/tv/gdst.php?id=st1
 汕头经济,http://8.138.7.223/tv/gdst.php?id=st2
-汕头综合,http://27.41.245.196:12315/hls/901/index.m3u8
-汕头经济,http://27.41.245.196:12315/hls/903/index.m3u8
-汕头综合,http://iptv.cqshushu.com/gddf.php?id=stzh&token=297ed1187881b9d2b5689ac0c757e841
-汕头经济,http://iptv.cqshushu.com/gddf.php?id=stsh&token=297ed1187881b9d2b5689ac0c757e841
 汕头综合,http://38.75.136.137:82/live1/gdsttv.m3u8?id=gdsttv1&auth=51a17fcc4d35bef1fea04018cbfafdeb
 汕头经济,http://38.75.136.137:82/live1/gdsttv.m3u8?id=gdsttv2&auth=51a17fcc4d35bef1fea04018cbfafdeb
 凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
@@ -871,7 +867,6 @@ TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
 广东新闻,http://120.237.39.10:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&down=1
 广州综合,https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=9e5008d4b91944fa76a957a93ae54870&txTime=1903e5f1cfd
 广州新闻,https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=4c09e8c2d093bcb692e036ae54ff87c7&txTime=1903e37cd8a
-广东卫视,http://go.bkpcp.top/mg/gdws
 翡翠台,http://183.62.8.58:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
 明珠台,http://183.62.8.58:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
 IPV6,#genre#
@@ -1654,6 +1649,7 @@ CGTN-法,http://go.bkpcp.top/mg/cgtnf
 浙江卫视,http://go.bkpcp.top/mg/zjws
 江苏卫视,http://go.bkpcp.top/mg/jsws
 湖南卫视,http://go.bkpcp.top/mg/hunws
+广东卫视,http://go.bkpcp.top/mg/gdws
 深圳卫视4k,http://go.bkpcp.top/mg/szws
 山东卫视,http://go.bkpcp.top/mg/sdws
 河南卫视,http://go.bkpcp.top/mg/hnws
