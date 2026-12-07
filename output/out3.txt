@@ -1868,7 +1868,6 @@ NOW英超3,http://109.61.81.147:1935/cdn7/767/mpegts?token=1d8c18a3d377f5418d250
 无线新闻台1,http://cc.123.rr.kg/163189/wxxwt
 无线新闻台2,https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
 无线新闻台3,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
-無綫新聞台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8
 明珠台,https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
 娱乐新闻台,http://ksyun-hdllive.miglass.mi.com/live/83gngy9fajuygjxcu6pmp3mqyt4pg8urk5bqp2vn6d2tx6x2rkawnet2g68h.flv
 TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/
