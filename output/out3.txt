@@ -481,23 +481,25 @@ Now新闻,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8#https://fast.hidns.vip/16
 TVB娱乐新闻台,http://cc.123.rr.kg/163189/ylxw
 华丽翡翠台,http://cc.123.rr.kg/163189/hlfct#https://cdn3.indevs.in/stream/live/hlt/
 千禧经典台,https://cdn3.indevs.in/stream/live/tvbc/
-美亚C+,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
 天映频道,https://cdn3.indevs.in/stream/live/typd/#https://10.fast.hidns.vip/163189/typd/
 天映经典,https://cdn3.indevs.in/stream/live/ccm/#https://10.fast.hidns.vip/163189/ccm/
 Astro AOD,https://cdn3.indevs.in/stream/live/aod/
 Astr AeC,https://cdn3.indevs.in/stream/live/aec/
 Astro 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
 Astro 欢喜台,https://cdn3.indevs.in/stream/live/hxt/
-Astro QJ,https://cdn3.indevs.in/stream/live/qj/
+八度空间,http://cc.123.rr.kg/163189/8tv
+CHU,http://cc.123.rr.kg/163189/chu
+CH5,http://cc.123.rr.kg/163189/ch5
+CH8,http://cc.123.rr.kg/163189/ch8
 TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/#https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
 TVB1,http://cc.123.rr.kg/163189/tvb1
 TVBJ1,http://cc.123.rr.kg/163189/j1
 ViuTV,https://10.fast.hidns.vip/163189/viu/
 ViuTVsix,https://10.fast.hidns.vip/163189/viu6/
-HOY77,https://hrtv.118138.xyz/hr/SE9ZIDc3.m3u8#https://fast.hidns.vip/163189/hoy#https://cdn6.cc.cd/163189/hoy
-HOY资讯台,https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8#https://fast.hidns.vip/163189/hoy78
-HOY国际财经台,https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8#https://cdn11.163189.xyz/163189/hoy76
-翡翠剧集台,https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8#http://cc.123.rr.kg/163189/tvbd
+HOY77,https://fast.hidns.vip/163189/hoy#https://cdn6.cc.cd/163189/hoy
+HOY资讯台,https://fast.hidns.vip/163189/hoy78
+HOY国际财经台,https://cdn11.163189.xyz/163189/hoy76
+翡翠剧集台,http://cc.123.rr.kg/163189/tvbd
 无线新闻台,https://cc.123.rr.kg/163189/wxxw
 TVB星河,http://cc.123.rr.kg/163189/tvbxh#https://cdn3.indevs.in/stream/live/tvbxh/
 无线功夫,https://cc.123.rr.kg/163189/yzwx
@@ -518,8 +520,6 @@ RTHK32,https://fast.hidns.vip/163189/rthk32
 香港国际卫视,http://player4.juyun.tv/camera/158562106.m3u8
 亚洲卫视,https://fenghuang.tv12.xyz/173.m3u8
 重温经典,http://8.138.7.223/tv/cwjd.php
-欧洲卫视,http://oh.eztv.vip/live/eztv1.m3u8
-亚洲新闻,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
 红牛REDBULL TV,https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
 Love Nature,https://bamus-lovenature-lg.amagi.tv/1080p-cc/index.m3u8#https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
 rrs03-央视频道,#genre#
@@ -925,6 +925,30 @@ CCTV5+,http://go.kdsvip.top/ysp/cctv5p
 翡翠台,http://183.62.8.58:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
 明珠台,http://183.62.8.58:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
 IPV6,#genre#
+CCTV1,http://121.30.176.232/000000001000/5000000004000002226/index.m3u8?Contentid=5000000004000002226&channel-id=bestzb&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV2,http://121.30.176.232/000000001000/1000000001000023315/index.m3u8?Contentid=1000000001000023315&channel-id=ystenlive&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV2,http://121.30.176.232/000000001000/5000000011000031101/index.m3u8?Contentid=5000000011000031101&channel-id=bestzb&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV3,http://121.30.176.232/000000001000/1000000001000013682/index.m3u8?Contentid=1000000001000013682&channel-id=ystenlive&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV4,http://121.30.176.232/000000001000/1000000005000265004/index.m3u8?Contentid=1000000005000265004&channel-id=ystenlive&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV5,http://121.30.176.232/000000001000/1000000005000025222/index.m3u8?Contentid=1000000005000025222&channel-id=ystenlive&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV5+,http://121.30.176.232/000000001000/1000000001000018504/index.m3u8?Contentid=1000000001000018504&channel-id=ystenlive&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV6,http://121.30.176.232/000000001000/1000000001000001737/index.m3u8?Contentid=1000000001000001737&channel-id=ystenlive&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV7,http://121.30.176.232/000000001000/1000000005000265007/index.m3u8?Contentid=1000000005000265007&channel-id=ystenlive&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV8,http://121.30.176.232/000000001000/1000000001000031433/index.m3u8?Contentid=1000000001000031433&channel-id=ystenlive&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV9,http://121.30.176.232/000000001000/6275371742726901431/index.m3u8?Contentid=6275371742726901431&channel-id=ystenlive&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV10,http://121.30.176.232/000000001000/5000000004000012827/index.m3u8?Contentid=5000000004000012827&channel-id=bestzb&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV11,http://121.30.176.232/000000001000/5000000011000031106/index.m3u8?Contentid=5000000011000031106&channel-id=bestzb&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV12,http://121.30.176.232/000000001000/1000000001000032494/index.m3u8?Contentid=1000000001000032494&channel-id=ystenlive&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV13,http://121.30.176.232/000000001000/5000000011000031108/index.m3u8?Contentid=5000000011000031108&channel-id=bestzb&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV14,http://121.30.176.232/000000001000/1000000001000008170/index.m3u8?Contentid=1000000001000008170&channel-id=ystenlive&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV15,http://121.30.176.232/000000001000/5000000011000031109/index.m3u8?Contentid=5000000011000031109&channel-id=bestzb&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV16,http://121.30.176.232/000000001000/5000000008000023253/index.m3u8?Contentid=5000000008000023253&channel-id=bestzb&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+CCTV17,http://121.30.176.232/000000001000/1000000006000268004/index.m3u8?Contentid=1000000006000268004&channel-id=ystenlive&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+三沙卫视,http://121.30.176.232/000000001000/2000000002000000106/index.m3u8?Contentid=2000000002000000106&channel-id=hnbblive&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+安徽卫视,http://121.30.176.232/000000001000/5000000004000023002/index.m3u8?Contentid=5000000004000023002&channel-id=bestzb&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+北京卫视,http://121.30.176.232/000000001000/1000000001000021288/index.m3u8?Contentid=1000000001000021288&channel-id=ystenlive&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+兵团卫视,http://121.30.176.232/000000001000/1000000005000266005/index.m3u8?Contentid=1000000005000266005&channel-id=ystenlive&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
+大湾区卫视,http://121.30.176.232/000000001000/1000000002000011619/index.m3u8?Contentid=1000000002000011619&channel-id=ystenlive&livemode=1&stbId=m&domain=cache.ott.fifalive.itv.cmvideo.cn
 CCTV1,http://[2409:8087:5804:11::411:1075]:8088/PLTV/81/224/3221226635/1.m3u8
 CCTV1,http://[2409:8087:5804:11::411:1075]:8088/PLTV/81/224/3221226737/1.m3u8
 CCTV2,http://[2409:8087:5804:11::411:1075]:8088/PLTV/81/224/3221226739/1.m3u8
@@ -1428,7 +1452,6 @@ Victory张靓颖,https://vdse.bdstatic.com//b39acdea3ded080449c968f0a3ed4fac.mp4
 翡翠台,http://cc.123.rr.kg/163189/fct
 N新闻台,http://66.187.76.101:9321/live/nownews.m3u8?h=c322e63865564d25bcb795c10e7d374c&e=1796111788
 N新闻台,https://fast.hidns.vip/163189/now
-HOY资讯台,https://fast.hidns.vip/163189/hoy78
 无线新闻台,rtmp://school.3class.cc/live/yifaTV-125
 无线新闻台1080,http://cc.123.rr.kg/163189/wxxwt
 无线新闻台1080,http://cc.123.rr.kg/163189/wxxw
@@ -1938,7 +1961,6 @@ MyTvSuper,http://ksyun-hdllive.miglass.mi.com/live/xr9kbc5erp9xq8bhjkr8tujeaq33u
 super综艺游戏节目,http://ksyun-hdllive.miglass.mi.com/live/7v5yusry7cu5bxk5u89uzd7c3a5e3cb4h35erneeunyc6fndk4faba6wbr4w.flv
 super爱回家,http://ksyun-hdllive.miglass.mi.com/live/ua83nn7an5nqvbr8jqwnas6jws7pppp5hjgbfaavn74rbvpwgszzd2gc8ppn.flv
 HOY TV,https://cc.123.rr.kg/163189/hoy
-翡翠剧集台,http://cc.123.rr.kg/163189/tvbd
 TVB娱乐新闻,http://cc.123.rr.kg/163189/ylxw
 澳门莲花,http://cc.123.rr.kg/163189/amlh
 凤凰中文0,http://cc.123.rr.kg/163189/fhzw
