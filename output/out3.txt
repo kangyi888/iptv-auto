@@ -896,6 +896,8 @@ CCTV5+,http://go.kdsvip.top/ysp/cctv5p
 汕头,#genre#
 汕头综合,js://sttv.js?id=st1
 汕头经济,js://sttv.js?id=st2
+汕头综合,http://id.dnmb.cn/gdst.php?id=st1
+汕头经济,http://id.dnmb.cn/gdst.php?id=st2
 汕头综合,http://8.138.7.223/tv/gdst.php?id=st1
 汕头经济,http://8.138.7.223/tv/gdst.php?id=st2
 汕头综合,http://38.75.136.137:82/live1/gdsttv.m3u8?id=gdsttv1&auth=51a17fcc4d35bef1fea04018cbfafdeb
