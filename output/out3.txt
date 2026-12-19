@@ -534,6 +534,7 @@ TVB PLUS台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456
 TVB PLUS台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=9
 TVB PLUS台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=2
 凤凰香港台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=2
+凤凰资讯台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=2
 凤凰中文台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=2
 娱乐新闻台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=2
 viu6台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=2
@@ -561,7 +562,7 @@ tvb星河台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=12345
 tvb生活台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=5
 tvb华语剧台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=5
 翡翠娱乐台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=36&s=2
-ccm,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=41&s=2
+天映经典,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=41&s=2
 功夫台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=2
 功夫台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=2
 天映频道台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=2
@@ -616,7 +617,7 @@ TVBS欢乐台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=1234
 靖天日本台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=32&s=3
 靖天国际台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=33&s=3
 龙华洋片台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=35&s=3
-龙华卡通[台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=34&s=3
+龙华卡通台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=34&s=3
 龙华偶像台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=37&s=3
 龙华日韩台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=36&s=3
 龙华经典台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=3
@@ -628,7 +629,7 @@ FTV旅游台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=12345
 FTV综艺台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=45&s=3
 八大精彩台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=46&s=3
 八大综艺台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=47&s=3
-八大娱乐[台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=48&s=3
+八大娱乐台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=48&s=3
 东森财经新闻台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=50&s=3
 ELTA综合台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=20&s=3
 ELTA宠物运动台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=3
@@ -1345,6 +1346,9 @@ CCTV5+,http://go.kdsvip.top/ysp/cctv5p
 汕头经济,http://8.138.7.223/tv/gdst.php?id=st2
 汕头综合,http://iptv.cqshushu.com/gddf.php?id=stzh&token=ef95a34e79073a68dc4c440087379a20
 汕头经济,http://iptv.cqshushu.com/gddf.php?id=stsh&token=ef95a34e79073a68dc4c440087379a20
+凤凰资讯,js://fhzx.js
+凤凰中文,js://fhzw.js
+凤凰香港,js://fhhk.js
 凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
 凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
