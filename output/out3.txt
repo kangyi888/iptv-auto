@@ -1663,6 +1663,8 @@ HOY77,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
 HOY78,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy78.flv
 ViuTV,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
 ViuTVsix,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
+NOW星影粤,https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
+NOW爆谷粤,https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
 广东本地,#genre#
 广东珠江荔枝,webview://https://www.gdtv.cn/tvChannelDetail/44
 广东新闻荔枝,webview://https://www.gdtv.cn/tvChannelDetail/45
